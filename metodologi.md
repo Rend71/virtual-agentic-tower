@@ -30,6 +30,37 @@ Dokumen hidup: setiap sesi boleh mengusulkan perbaikan metodologi; perubahan bes
 - Anti-slop: laporan bebas pola AI-slop; angka dan klaim selalu bertanggal dan bersumber; bedakan terverifikasi live, dari dokumen, dan belum terverifikasi.
 - Setiap temuan yang diperiksa dicatat di indeks arsip pada pekerjaan yang sama, termasuk yang ditolak, supaya pemeriksaan tidak diulang tanpa alasan.
 
+## Prinsip laporan sesi
+
+Laporan ditulis untuk pembaca yang tidak menyaksikan sesinya dan hanya punya
+beberapa menit. Beban memahami diletakkan pada penulis, bukan pembaca.
+
+- **Awal laporan menyatakan temuannya.** Judul dan paragraf pertama menyebut
+  apa yang ditemukan, ruang lingkupnya, dan angka utamanya bila ada. Latar
+  belakang menyusul seperlunya; pembaca yang berhenti di awal tetap pulang
+  dengan pengertian yang benar.
+- **Bukti terkuat tampil pertama.** Pemeriksaan atau pengamatan paling
+  menentukan diletakkan di depan, bukan disimpan sebagai kejutan di akhir.
+  Urutan isi mengikuti urutan argumen: satu bagian untuk satu klaim pendukung.
+- **Klaim dikalibrasi terhadap kekuatan buktinya.** Yang terukur pada banyak
+  sampel dinyatakan tegas beserta angkanya; yang terukur sempit disebut
+  sempitnya; yang baru didukung mekanisme dinyatakan sebagai dugaan kerja;
+  yang anekdotal dilabeli anekdotal. Ringkasan tidak pernah mengklaim lebih
+  daripada yang ditunjukkan isi laporan, dan setiap angka menyebut jumlah
+  sampel serta sebarannya bila relevan.
+- **Batas keberlakuan dinyatakan.** Laporan menyebut di mana temuan berhenti
+  berlaku: yang tidak diuji, syarat yang harus dipenuhi, dan hal yang masih
+  bisa membuktikan vonisnya keliru. Vonis tanpa batas adalah klaim pemasaran.
+- **Figur membawa satu klaim.** Setiap grafik atau diagram dibuat untuk satu
+  pernyataan yang bisa diperiksa mata sekilas; judul keterangannya adalah
+  kalimat pernyataan itu, dan keterangannya menyebut data apa yang digambar
+  beserta ketidakpastiannya. Ketidakpastian ditampilkan, bukan disembunyikan
+  di balik rata-rata tunggal; bentuk figur dipilih dari jenis klaimnya, dan
+  warna tidak pernah menjadi satu-satunya pembawa makna.
+- **Satu contoh berjalan.** Bila memungkinkan, satu kasus konkret yang sama
+  dibawa dari awal sampai akhir laporan, supaya pembaca menilai argumen
+  abstrak lewat satu perkara nyata.
+
 ## Format arsip (aman dan dipahami AI mana pun)
 
 Arsip adalah repo git ini:
