@@ -16,11 +16,49 @@ Dokumen hidup: setiap sesi boleh mengusulkan perbaikan metodologi; perubahan bes
 
 ## Lima tugas per sesi
 
-1. **Teliti.** Sapu yang terpopuler, teratas di leaderboard, terbanyak dipakai, terbaru, dan paling tren dari: Skills, MCP, API gratis, dan hal lain tentang AI. Sumber boleh apa saja yang relevan: konsep, ide, opini, artikel jurnal, konten medsos, YouTube, forum, website, Google, blog. Jangkar tetap: mcpmarket.com, typingmind.com/skills, GitHub (trending, pencarian bintang/push), daftar awesome, leaderboard model/API, dan indeks arsip ini sendiri sebagai ingatan anti-duplikat.
+1. **Teliti.** Sapu yang terpopuler, teratas di leaderboard, terbanyak dipakai, terbaru, dan paling tren dari: Skills, MCP, API gratis, dan hal lain tentang AI. Sumber boleh apa saja yang relevan: konsep, ide, opini, artikel jurnal, konten medsos, YouTube, forum, website, Google, blog. Jangkar tetap dirinci di bagian Jangkar pemantauan di bawah, ditambah GitHub (trending, pencarian bintang/push), daftar awesome, dan indeks arsip ini sendiri sebagai ingatan anti-duplikat.
 2. **Uji dan simulasi.** Klaim tidak diterima dari halaman pemasaran. Yang layak diuji: baca kode/dokumen aslinya, jalankan uji kecil yang aman (salinan, data generik, tanpa data internal), atau simulasikan skenario pemakaian pemilik. Catat hasil uji apa adanya, termasuk yang gagal.
 3. **Rancang jalur pakai.** Untuk tiap temuan yang lolos saring, nilai empat jalur: (a) dipakai tanpa integrasi, (b) integrasi as-is, (c) integrasi dengan modifikasi, (d) tulis ulang clean-room. Sertakan biaya, risiko, dan beban perawatan tiap jalur.
 4. **Ajukan atau arsipkan.** Yang bermanfaat langsung diajukan ke pemilik sebagai usulan keputusan (satu usulan terkuat per sesi, sisanya antre). Yang belum bermanfaat langsung tetap diteliti dan diarsipkan sebagai jaga-jaga potensial, diberi label pemicu kapan ia menjadi relevan.
 5. **Amankan hasil.** Tulis ke arsip (lihat Format arsip), commit git lokal, lalu unggah ke GitHub bila akses tersedia. Tanpa akses, arsip lokal tetap rapi dan siap dorong kapan pun.
+
+## Jangkar pemantauan
+
+Situs agregator dan leaderboard berikut adalah titik berangkat tetap tiap sesi,
+dipilih karena terverifikasi hidup dan berguna untuk menemukan kandidat serta
+membaca tren. Aturan mainnya satu: **direktori menemukan, leaderboard
+menyaring, vonis tetap dari membaca sumber aslinya dan uji sendiri.** Klaim
+direktori — ukuran katalog, angka install, peringkat — bukan bukti mutu atau
+keamanan; hampir semua direktori menjual penempatan dan angkanya bisa
+digelembungkan. Status gratis suatu API ditetapkan dari halaman resmi
+penyedianya pada hari pemeriksaan, bukan dari direktori, karena direktori
+sering berbeda jawaban soal penyedia yang sama.
+
+- **MCP:** mcpmarket.com; Official MCP Registry
+  (registry.modelcontextprotocol.io) sebagai sumber hulu ber-API publik;
+  mcpbeat.com untuk tren dari unduhan dan pengujian endpoint; Glama
+  (glama.ai/mcp/servers) katalog terluas; PulseMCP (pulsemcp.com/servers)
+  untuk klasifikasi resmi/komunitas. Untuk vetting sebelum adopsi, daftar
+  pendek yang lebih aman: Docker MCP Catalog (hub.docker.com/mcp) dan
+  best-of-mcp-servers (github.com/tolkonepiu/best-of-mcp-servers).
+- **Skills:** typingmind.com/skills; skills.sh sebagai jangkar utama
+  leaderboard dan tren; claudemarketplaces.com untuk entri terbaru
+  bertanggal; skillsmp.com sebagai indeks mentah untuk pencarian, tanpa
+  kurasi.
+- **API gratis:** llmlatency.dev/free-llm-api, yang memeriksa syarat dari
+  halaman resmi penyedia dan memisah gratis permanen dari kredit sekali
+  pakai; github.com/mnfst/awesome-free-llm-apis untuk daftar free tier
+  permanen.
+- **Leaderboard model dan agen:** artificialanalysis.ai (kemampuan, harga,
+  kecepatan), arena.ai/leaderboard (preferensi manusia), epoch.ai/benchmarks
+  (data benchmark terbuka).
+- **Radar lokal Indonesia:** digimarket.co.id/kategori/ai-tools — direktori
+  AI lokal yang hidup; peringkatnya bisa dibeli, jadi ia radar, bukan daftar
+  tepercaya.
+
+Daftar jangkar ini ditinjau berkala: situs yang basi, menjual peringkat tanpa
+penanda, atau menyesatkan dibuang dari daftar, dan penggantinya dicatat
+alasannya di laporan sesi.
 
 ## Prinsip kerja
 
