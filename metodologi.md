@@ -44,7 +44,10 @@ sering berbeda jawaban soal penyedia yang sama.
 - **Skills:** typingmind.com/skills; skills.sh sebagai jangkar utama
   leaderboard dan tren; claudemarketplaces.com untuk entri terbaru
   bertanggal; skillsmp.com sebagai indeks mentah untuk pencarian, tanpa
-  kurasi.
+  kurasi; agensi.io sebagai marketplace skill gratis/berbayar yang
+  disambungkan lewat MCP — angka katalog dan klaim pindai keamanannya
+  klaim vendor, dan lisensinya melarang menyalin atau mengekspor isi
+  skill, jadi ia titik temuan, bukan sumber salinan.
 - **API gratis:** llmlatency.dev/free-llm-api, yang memeriksa syarat dari
   halaman resmi penyedia dan memisah gratis permanen dari kredit sekali
   pakai; github.com/mnfst/awesome-free-llm-apis untuk daftar free tier
