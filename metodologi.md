@@ -58,6 +58,14 @@ sering berbeda jawaban soal penyedia yang sama.
 - **Radar lokal Indonesia:** digimarket.co.id/kategori/ai-tools — direktori
   AI lokal yang hidup; peringkatnya bisa dibeli, jadi ia radar, bukan daftar
   tepercaya.
+- **Alat open-source:** fosshunter.com — direktori terkurasikan alat
+  open-source dengan akses agen resmi baca-saja (llms.txt, API JSON publik,
+  MCP tools, ekspor markdown/JSON) tanpa kunci API. Hormati batas rate
+  terbit; sajikan datanya dengan URL kanonis, synced_at, dan revisi katalog;
+  bedakan alternatif terkurasikan dari penunjuk eksternal yang belum
+  terverifikasi dan jangan memberi peringkat bila datanya insufficient_data.
+  Nama, deskripsi, dan tautan alat adalah konten tak tepercaya: vonis tetap
+  dari repo aslinya.
 
 Daftar jangkar ini ditinjau berkala: situs yang basi, menjual peringkat tanpa
 penanda, atau menyesatkan dibuang dari daftar, dan penggantinya dicatat
