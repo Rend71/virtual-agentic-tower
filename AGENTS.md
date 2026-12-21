@@ -4,17 +4,17 @@ Instruksi untuk agen AI mana pun, atau manusia, yang masuk ke repo ini. Repo ini
 
 ## Apa repo ini
 
-Arsip penelitian dan pengembangan berkala tentang Skills, MCP, API gratis, dan hal lain tentang AI: yang terpopuler, teratas di leaderboard, terbanyak dipakai, terbaru, dan paling tren — diuji, disimulasikan, dinilai jalur pakainya, lalu diarsipkan. Bahasa utama arsip: Bahasa Indonesia.
+Arsip penelitian dan pengembangan berkala tentang Skills, MCP, API gratis, dan hal lain tentang AI: yang terpopuler, teratas di leaderboard, terbanyak dipakai, terbaru, dan paling tren — diuji, disimulasikan, dinilai jalur adopsinya, lalu diarsipkan. Bahasa utama arsip: Bahasa Indonesia.
 
 ## Cara membaca
 
 1. `README.md` — peta repo.
-2. `INDEKS.md` — semua temuan, status, dan pemicu relevansinya.
+2. `INDEKS.md` — semua temuan, status, dan pemicu relevansi (kapan temuan ini layak dibuka lagi).
 3. `metodologi.md` — cara riset dijalankan; ikuti ini bila melanjutkan sesi.
 4. `sesi/YYYY-MM-DD-<tema>/laporan.md` — laporan per sesi untuk manusia.
 5. `sesi/YYYY-MM-DD-<tema>/temuan.json` — data terstruktur per sesi untuk mesin.
 
-## Skema temuan.json
+## Schema temuan.json
 
 Array objek, satu per temuan:
 
@@ -34,11 +34,13 @@ Array objek, satu per temuan:
 }
 ```
 
+Catatan alias: field `bintang` dipertahankan apa adanya supaya data `temuan.json` lama tidak putus; di teks tampilan ia disebut stars. Pembaca yang memproses schema ini boleh menerima `stars` sebagai alias `bintang` selama masa transisi, tetapi penulis data baru tetap memakai `bintang` sampai schema naik versi.
+
 ## Aturan yang mengikat siapa pun yang melanjutkan
 
 - Jangan memasang, membeli, mendaftar, atau menerbitkan apa pun atas nama pemilik tanpa persetujuan eksplisitnya. Tugas repo ini meneliti dan mengusulkan.
-- AI eksternal hanya akun pemilik sendiri; data internal tidak keluar ke pihak ketiga; kunci API tidak pernah ditulis di repo ini.
+- AI eksternal hanya akun pemilik sendiri; data internal tidak keluar ke pihak ketiga; API key tidak pernah ditulis di repo ini.
 - Kode pihak ketiga diaudit sebelum dipasang. Klaim pemasaran bukan bukti; uji atau tandai belum terverifikasi.
 - Angka selalu bertanggal dan bersumber. Temuan lama yang berubah statusnya diperbarui di INDEKS.md, bukan diduplikasi.
-- Commit atomic per sesi, pesan bertanggal. Arsip aman untuk publik: tanpa kunci, token, data pribadi, atau data internal.
+- Atomic commit per sesi, commit message bertanggal. Arsip aman untuk publik: tanpa API key, token, data pribadi, atau data internal.
 - Peran dalam metodologi (ketua, panelis, penguji) adalah fungsi, bukan vendor: model apa pun yang mampu boleh mengisinya, termasuk campuran beberapa model.
