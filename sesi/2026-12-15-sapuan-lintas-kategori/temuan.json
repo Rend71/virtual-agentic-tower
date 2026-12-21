@@ -1,0 +1,151 @@
+[
+  {
+    "nama": "Cloudflare Workers AI",
+    "url": "https://developers.cloudflare.com/workers-ai/platform/pricing/",
+    "kategori": "api-gratis",
+    "tanggal_diperiksa": "2026-12-15",
+    "metrik": {
+      "catatan": "Halaman harga resmi diperbarui 2026-12-14, dibaca 2026-12-15: 10.000 Neurons/hari gratis, reset 00.00 UTC, kelebihan berujung galat pada paket gratis. Hitungan sesi: panggilan 2.000 token masuk + 1.000 keluar = ±132 Neurons di model 120B (±75/hari), ±46 di model 26B (±219/hari), ±47 di model flash kecil (±210/hari)."
+    },
+    "klaim": "Direktori: puluhan model gratis tanpa kartu.",
+    "fakta": "Dari halaman resmi penyedia: yang gratis jatah hariannya, semua model berbayar per Neuron, model frontier terkuat dikecualikan dari paket gratis sejak pertengahan 2026. Dokumen resmi menyatakan tidak melatih dari konten pelanggan dan retensi nol untuk inferensi standar (pengecualian pencatatan gateway/batch). Syarat kartu belum terverifikasi resmi. Belum diuji live; belum ada pendaftaran.",
+    "status": "usulan",
+    "jalur_pakai": "as-is",
+    "pemicu_relevansi": "Kebutuhan panel peninjau/cadangan harian permanen yang tidak melatih dari prompt; keputusan pendaftaran dan kunci lewat brankas menunggu pemilik.",
+    "risiko": "Jatah dan katalog bisa berubah sepihak; data internal tetap tidak keluar; jangan aktifkan pencatatan gateway."
+  },
+  {
+    "nama": "Excel MCP Server (haris-musa/excel-mcp-server)",
+    "url": "https://github.com/haris-musa/excel-mcp-server",
+    "kategori": "mcp",
+    "tanggal_diperiksa": "2026-12-15",
+    "metrik": {
+      "bintang": 4421,
+      "fork": 509,
+      "catatan": "Repo asli 2026-12-15: MIT, 42 rilis, dibuat 2025-02-12. Audit pihak ketiga 2026-11-30: 46 tool, handshake lulus sandbox tanpa jaringan, 0 advisory dikenal."
+    },
+    "klaim": "Agen membuat dan menyunting Excel (grafik, PivotTable, rumus) tanpa aplikasi Excel; aman secara desain; mesin rumus 479 fungsi dicocokkan ke puluhan ribu rumus Excel asli.",
+    "fakta": "Dari repo asli: flag folder membatasi berkas, mode baca-saja hanya tool baca, rumus jaringan/rujukan workbook lain ditolak, simpan atomik, tulis makro mati kecuali flag eksplisit, makro tidak pernah dijalankan. Tanpa flag folder semua berkas terjangkau terbuka; pagar bersifat pilihan bukan bawaan. Simulasi sesi ini (bukan uji produk): audit baca-saja workbook generik membaca rumus apa adanya, nilai cache kosong, hash tidak berubah. Mesin rumus dan produknya belum diuji live. Prasyarat pengelola paket Python belum terpasang di mesin pemilik.",
+    "status": "usulan",
+    "jalur_pakai": "as-is",
+    "pemicu_relevansi": "Audit/bedah berkas spreadsheet berulang; uji baca-saja terkurung pada salinan sesudah audit kode dan persetujuan pemilik.",
+    "risiko": "Injeksi prompt dari isi sel workbook luar; tool tulis/hapus nyata; permukaan tool memakan konteks; tanda tangan digital dokumen hilang saat disunting."
+  },
+  {
+    "nama": "education-agent-skills (GarethManning/education-agent-skills)",
+    "url": "https://github.com/GarethManning/education-agent-skills",
+    "kategori": "skill",
+    "tanggal_diperiksa": "2026-12-15",
+    "metrik": {
+      "bintang": 1148,
+      "fork": 156,
+      "catatan": "Repo asli 2026-12-15: dibuat 2026-03-01, rilis v3.2.0, lisensi CC BY-SA 4.0 (GitHub menampilkan NOASSERTION). Install gabungan direktori pihak ketiga ±37 ribu awal Des 2026, bukan angka live."
+    },
+    "klaim": "165 skill pendidikan berbasis bukti, 20 domain; menang 10/10 uji buta dua keluarga model.",
+    "fakta": "Dari repo asli: 152 skill pendidik lewat 8 router ±520 token, audit mandiri pena merah, peringkat bukti empat tingkat, penolakan pseudosains pendidikan, catatan jujur bahwa draf AI bukan intervensi tervalidasi. Klaim 10/10 klaim penulis belum terverifikasi mandiri. Simulasi sesi ini: pola auditnya menangkap 4/4 cacat yang sengaja ditanam di rancangan generik. Konteks kurikulum internasional, bukan kurikulum nasional pemilik.",
+    "status": "usulan",
+    "jalur_pakai": "tulis-ulang",
+    "pemicu_relevansi": "Revisi skill perangkat ajar berikutnya: pinjam pola router hemat konteks, audit pena merah, label peringkat bukti secara clean-room.",
+    "risiko": "CC BY-SA 4.0: menyalin teks mewajibkan share-alike dan atribusi; isi tidak menggantikan dokumen kurikulum resmi."
+  },
+  {
+    "nama": "k12-teacher-skills (anthropics/k12-teacher-skills)",
+    "url": "https://github.com/anthropics/k12-teacher-skills",
+    "kategori": "skill",
+    "tanggal_diperiksa": "2026-12-15",
+    "metrik": {
+      "bintang": 697,
+      "fork": 120,
+      "catatan": "Repo asli 2026-12-15: Apache-2.0, 6 commit, tanpa rilis."
+    },
+    "klaim": "Empat skill guru: rancangan pelajaran, diferensiasi, persiapan, cek pemahaman.",
+    "fakta": "Dari repo asli: bergantung basis standar negara lain sehingga isi kurang relevan; folder evals berisi rubrik eval yang bisa dipinjam polanya. Belum diuji live.",
+    "status": "arsip-potensial",
+    "jalur_pakai": "tulis-ulang",
+    "pemicu_relevansi": "Kebutuhan eval terukur untuk skill perangkat ajar.",
+    "risiko": "Standar negara lain tidak menggantikan dokumen resmi pemilik; label tingkat diferensiasi tidak boleh tampil di perangkat ajar."
+  },
+  {
+    "nama": "hyperframes (heygen-com/hyperframes)",
+    "url": "https://github.com/heygen-com/hyperframes",
+    "kategori": "alat",
+    "tanggal_diperiksa": "2026-12-15",
+    "metrik": {
+      "bintang": 103932,
+      "fork": 9906,
+      "catatan": "Repo asli 2026-12-15: Apache-2.0, 732 rilis; skill terkait ±1,9 juta install menurut daftar 2026-12-14."
+    },
+    "klaim": "Kerangka video HTML-ke-MP4 dengan alur explainer tanpa wajah dari teks.",
+    "fakta": "Dari dokumen repo: 10 skill terbit, butuh runtime Node 22.19+ dan pengolah video; keduanya terverifikasi tersedia di mesin pemilik 2026-12-15. Mutu hasil dan klaim deterministik belum terverifikasi; permukaan kode besar.",
+    "status": "arsip-potensial",
+    "jalur_pakai": "as-is",
+    "pemicu_relevansi": "Kebutuhan klip explainer vertikal berulang; uji satu klip pendek generik sesudah audit.",
+    "risiko": "Render lokal berat; upsell studio berbayar; skill komunitas di repo sama wajib ditinjau terpisah."
+  },
+  {
+    "nama": "citation-verification (KalarisLabs/research-agent-skills)",
+    "url": "https://github.com/KalarisLabs/research-agent-skills",
+    "kategori": "skill",
+    "tanggal_diperiksa": "2026-12-15",
+    "metrik": {
+      "bintang": 280,
+      "fork": 35,
+      "catatan": "Repo asli 2026-12-15; install direktori ±697, angka antar-direktori berbeda."
+    },
+    "klaim": "Memeriksa sitasi ke basis data akademik; benchmark penulis menandai 4/4 sitasi karangan dan 4/4 rusak, lolos 10/10 asli.",
+    "fakta": "Klaim penulis dari dokumen, sampel kecil, belum diuji ulang. Lisensi per berkas belum bersih (badge MIT, GitHub NOASSERTION, ada folder lisensi pihak ketiga).",
+    "status": "arsip-potensial",
+    "jalur_pakai": "modifikasi",
+    "pemicu_relevansi": "Laporan riset berikutnya yang memuat daftar pustaka/DOI; pinjam pola gerbang verifikasinya.",
+    "risiko": "Skrip butuh jaringan ke API akademik; hanya metadata sitasi yang keluar, naskah internal tidak dikirim."
+  },
+  {
+    "nama": "Playwright MCP (microsoft/playwright-mcp)",
+    "url": "https://github.com/microsoft/playwright-mcp",
+    "kategori": "mcp",
+    "tanggal_diperiksa": "2026-12-15",
+    "metrik": {
+      "bintang": 41027,
+      "fork": 3607,
+      "catatan": "Repo asli 2026-12-15: Apache-2.0; ±12,6 juta install/minggu menurut pengukur pihak ketiga; masuk katalog vetting terkurasi dan registry resmi."
+    },
+    "klaim": "Otomasi browser untuk agen lewat snapshot aksesibilitas, bukan tangkapan layar.",
+    "fakta": "Dari repo asli: dokumentasi sendiri memperingatkan bukan batas keamanan; batas origin tidak mengikat redirect; tool eksekusi kode setara shell; tanpa profil terisolasi sesi login ikut terbawa. Belum diuji live sesi ini.",
+    "status": "arsip-potensial",
+    "jalur_pakai": "as-is",
+    "pemicu_relevansi": "Verifikasi UI berulang yang bisa ditulis sebagai skenario tetap; profil terisolasi, persetujuan per tool tulis.",
+    "risiko": "Injeksi prompt dari halaman web bertemu tool tulis; cookie/login profil adalah kredensial de facto."
+  },
+  {
+    "nama": "Google Workspace MCP Server (taylorwilsdon/google_workspace_mcp)",
+    "url": "https://github.com/taylorwilsdon/google_workspace_mcp",
+    "kategori": "mcp",
+    "tanggal_diperiksa": "2026-12-15",
+    "metrik": {
+      "bintang": 3661,
+      "fork": 1167,
+      "catatan": "Repo asli 2026-12-15: MIT, 128 rilis, terdaftar di registry resmi; audit pihak ketiga Okt 2026 memberi 5,4/10 karena bawaan longgar."
+    },
+    "klaim": "120+ tool untuk 12 layanan workspace: email, drive, dokumen, spreadsheet, formulir, skrip.",
+    "fakta": "Dari repo asli: mode baca-saja dan pembatasan per layanan tersedia, tetapi bawaan tanpa flag meminta scope tulis seluruh akun termasuk kirim email, berbagi publik, menulis dan menjalankan skrip. Dokumentasi aslinya memperingatkan injeksi prompt. Konektor resmi yang sudah terhubung menutup kebutuhan harian pemilik.",
+    "status": "arsip-potensial",
+    "jalur_pakai": "tanpa-integrasi",
+    "pemicu_relevansi": "Celah konkret yang tidak bisa ditutup konektor resmi; bila tiba, akun terbatas, scope sempit, tool skrip mati.",
+    "risiko": "Konten tak tepercaya dan tool kirim/berbagi/hapus dalam satu sesi; token tersimpan lokal setara kata sandi."
+  },
+  {
+    "nama": "Cerebras",
+    "url": "https://www.cerebras.ai/",
+    "kategori": "api-gratis",
+    "tanggal_diperiksa": "2026-12-15",
+    "metrik": {
+      "catatan": "Dokumen resmi penyedia diperbarui 2026-12-11, dibaca 2026-12-15."
+    },
+    "klaim": "Direktori lama: kuota gratis harian besar, permanen.",
+    "fakta": "Dari dokumen resmi: kredit sekali pakai kedaluwarsa 30 hari, wajib metode pembayaran terverifikasi, tegas tidak ada tier gratis permanen. Direktori yang masih menulis gratis permanen sudah salah.",
+    "status": "ditolak",
+    "jalur_pakai": "tanpa-integrasi",
+    "pemicu_relevansi": "Hanya bila penyedia menerbitkan tier gratis permanen tertulis di halaman resminya.",
+    "risiko": "Membangun di atas kredit sekali pakai yang kedaluwarsa; metode pembayaran terikat."
+  }
+]
