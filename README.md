@@ -32,6 +32,7 @@ Sesi R&D berjalan berkala. Satu sesi satu tema atau satu sweep lintas kategori; 
 - **Manusia membaca:** [INDEKS.md](INDEKS.md) — semua temuan, status, dan pemicu relevansi (kapan temuan ini layak dibuka lagi).
 - **Agen AI melanjutkan:** [AGENTS.md](AGENTS.md) — instruksi masuk, schema `temuan.json`, dan aturan yang mengikat siapa pun yang meneruskan.
 - **Memahami caranya:** [metodologi.md](metodologi.md) — lima tugas per sesi dan standar keamanannya.
+- **Pola keputusannya:** [pola/poin-kontribusi.md](pola/poin-kontribusi.md) — vonis adopsi, uji kontras, artefak dulu, dan batas pakainya, dengan catatan kaki mendukung/bd./read.
 - **Istilah yang dipakai:** [GLOSSARY.md](GLOSSARY.md) — daftar istilah baku, mana yang dibiarkan aslinya dan mana yang diterjemahkan.
 
 Arsip ini aman untuk publik: tanpa API key, token, data pribadi, atau data internal, dan identitas pemilik tidak ditulis di dalamnya.

@@ -13,6 +13,8 @@ Arsip penelitian dan pengembangan berkala tentang Skills, MCP, API gratis, dan h
 3. `metodologi.md` — cara riset dijalankan; ikuti ini bila melanjutkan sesi.
 4. `sesi/YYYY-MM-DD-<tema>/laporan.md` — laporan per sesi untuk manusia.
 5. `sesi/YYYY-MM-DD-<tema>/temuan.json` — data terstruktur per sesi untuk mesin.
+6. `pola/poin-kontribusi.md` — pola keputusan di balik arsip ini dan batas pakainya.
+7. `GLOSSARY.md` — daftar istilah baku.
 
 ## Schema temuan.json
 

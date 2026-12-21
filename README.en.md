@@ -32,6 +32,7 @@ R&D sessions run periodically. One session covers one theme or one cross-categor
 - **Humans reading:** [INDEKS.md](INDEKS.md) — every finding, its status, and its relevance trigger.
 - **AI agents continuing:** [AGENTS.md](AGENTS.md) — entry instructions, the `temuan.json` schema, and the rules binding whoever continues.
 - **Understanding the method:** [metodologi.md](metodologi.md) — the five tasks per session and the safety standard (Indonesian).
+- **Decision patterns:** [pola/poin-kontribusi.md](pola/poin-kontribusi.md) — adoption verdicts, contrast testing, artifact-first, and their limits, with supporting/compare/read footnotes (Indonesian).
 - **Terms used:** [GLOSSARY.md](GLOSSARY.md) — the standard term list, which terms stay in their original form and which are translated (Indonesian).
 
 This archive is safe to publish: no keys, tokens, personal data, or internal data, and the owner's identity is not written anywhere in it.
