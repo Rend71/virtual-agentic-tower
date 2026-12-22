@@ -1,0 +1,150 @@
+[
+  {
+    "nama": "diagram-design (cathrynlavery)",
+    "url": "https://skillselion.com/skills/cathrynlavery/diagram-design",
+    "kategori": "skill",
+    "tanggal_diperiksa": "2026-12-22",
+    "metrik": {
+      "bintang": 83377,
+      "fork": 5735,
+      "catatan": "Repo/direktori 2026-12-22: MIT, push terakhir 2026-12-19, +-49,4 ribu install direktori skill, SKILL.md +-40 KB, 342 berkas."
+    },
+    "klaim": "54 tipe diagram HTML/SVG mandiri dengan gerbang style guide.",
+    "fakta": "Dari dokumen: klaim 54 tipe konsisten saat ini, dokumen lama 39-50; bukan skill ringan; audit pemindai direktori dari dokumen, belum uji sendiri.",
+    "status": "usulan",
+    "jalur_pakai": "modifikasi",
+    "pemicu_relevansi": "Kebutuhan diagram berulang dokumen/slide/media; pin commit, audit skrip, uji dummy data generik.",
+    "risiko": "Skrip lokal berizin agen; style guide tertimpa update; upstream sangat aktif."
+  },
+  {
+    "nama": "OVHcloud AI Endpoints (jalur anonim)",
+    "url": "https://docs.ovhcloud.com/en/guides/public-cloud/ai-machine-learning/ai-endpoints-getting-started",
+    "kategori": "api-gratis",
+    "tanggal_diperiksa": "2026-12-22",
+    "metrik": {
+      "catatan": "Halaman resmi dibaca 2026-12-22: anonim 2 request/menit/IP/model tanpa kunci; berkunci 400/menit/proyek."
+    },
+    "klaim": "Akses model tanpa kunci, data tidak disimpan.",
+    "fakta": "Terverifikasi live dari halaman resmi: batas anonim terhitung, no-store tertulis, halaman Labs menyatakan data tidak melatih model. Belum diuji panggilan nyata.",
+    "status": "usulan",
+    "jalur_pakai": "as-is",
+    "pemicu_relevansi": "Peninjau cadangan terjadwal/pemecah seri; uji kecil data generik dulu.",
+    "risiko": "Lambat 2/menit/model; akses anonim bisa dicabut sepihak; data internal tetap tidak keluar."
+  },
+  {
+    "nama": "MCP Solver (szeider/mcp-solver) - pola verify independen",
+    "url": "https://github.com/szeider/mcp-solver",
+    "kategori": "mcp",
+    "tanggal_diperiksa": "2026-12-22",
+    "metrik": {
+      "bintang": 190,
+      "fork": 23,
+      "catatan": "Repo 2026-12-22: MIT, versi 4, backend SAT/MaxSAT/SMT/CP/ASP."
+    },
+    "klaim": "Model menulis program solver, server menjalankan dan memverifikasi.",
+    "fakta": "Dari README: submit menjalankan ulang di direktori terisolasi dan melaporkan verify(); server tidak membandingkan solusi dengan soal. Contoh shift terverifikasi manual. Nama paket publik dipegang pihak ketiga berkode basi.",
+    "status": "usulan",
+    "jalur_pakai": "tulis-ulang",
+    "pemicu_relevansi": "Kebutuhan pembuktian kelayakan/optimal di luar solver yang ada; pola ditulis ulang, server tidak dipasang as-is.",
+    "risiko": "Eksekusi kode model; salah nama paket memasang kode orang lain."
+  },
+  {
+    "nama": "Anki MCP Server (ankimcp)",
+    "url": "https://github.com/ankimcp/anki-mcp-server",
+    "kategori": "mcp",
+    "tanggal_diperiksa": "2026-12-22",
+    "metrik": {
+      "bintang": 621,
+      "fork": 41,
+      "catatan": "MIT, rilis 0.28.1 2026-12-18, 53 tool, +-1.479 install npm/minggu."
+    },
+    "klaim": "Kelola flashcard spaced repetition lewat MCP, ada read-only.",
+    "fakta": "Dari dokumen: README menyarankan addon aplikasi untuk kebanyakan setup; audit sandbox pihak ketiga mencatat initialize gagal, belum terverifikasi sendiri.",
+    "status": "arsip-potensial",
+    "jalur_pakai": "as-is",
+    "pemicu_relevansi": "Adopsi aplikasi flashcard untuk kelas/pribadi; lokal, read-only dulu, tool hapus mati, deck dummy.",
+    "risiko": "Tool hapus nyata, ambil URL/berkas lokal, mode tunnel jarak jauh, injeksi isi kartu."
+  },
+  {
+    "nama": "Zoteus (oscardvs)",
+    "url": "https://serverdex.io/server/io-github-oscardvs-zoteus",
+    "kategori": "mcp",
+    "tanggal_diperiksa": "2026-12-22",
+    "metrik": {
+      "bintang": 75,
+      "fork": 11,
+      "catatan": "MIT, versi 1.28.0 terdaftar 2026-12-18, +-1.999 unduhan npm/minggu."
+    },
+    "klaim": "MCP pustaka riset dengan safe writes.",
+    "fakta": "Dari dokumen: hapus permanen mati bawaan, trash reversibel, optimistic locking; konfirmasi bulk-write mati bawaan harus dinyalakan.",
+    "status": "arsip-potensial",
+    "jalur_pakai": "as-is",
+    "pemicu_relevansi": "Pustaka riset pindah ke aplikasi tersebut; lokal tanpa endpoint hosted.",
+    "risiko": "Tool tulis pustaka, kunci API, injeksi teks dokumen."
+  },
+  {
+    "nama": "Remotion Elements (remotion-dev/skills)",
+    "url": "https://github.com/remotion-dev/skills",
+    "kategori": "skill",
+    "tanggal_diperiksa": "2026-12-22",
+    "metrik": {
+      "bintang": 9938,
+      "fork": 1142,
+      "catatan": "Rekap 2026-12-16: 173.970 install, tumbuh 60%; commit terakhir 2026-12-14."
+    },
+    "klaim": "Komponen video siap pakai, gratis dipasang.",
+    "fakta": "Dari repo asli: tidak ada berkas lisensi skill; framework berlisensi source-available; skill pendamping terhubung checkout berbayar.",
+    "status": "arsip-potensial",
+    "jalur_pakai": "tanpa-integrasi",
+    "pemicu_relevansi": "Lisensi repo diterbitkan dan syarat komersial dipastikan cocok.",
+    "risiko": "Lisensi ganda tidak jelas, komponen tersalin ke proyek, permukaan pembelian."
+  },
+  {
+    "nama": "Sayglyph",
+    "url": "https://www.fosshunter.com/tools/sayglyph",
+    "kategori": "alat",
+    "tanggal_diperiksa": "2026-12-22",
+    "metrik": {
+      "bintang": 10,
+      "catatan": "Katalog teramati 2026-12-21: Apache-2.0, push terakhir 2026-12-16; synced_at/revisi katalog tidak tampil."
+    },
+    "klaim": "Dikte lokal tanpa akun/telemetri.",
+    "fakta": "Klaim katalog, repo asli belum dibaca; bintang sangat kecil.",
+    "status": "arsip-potensial",
+    "jalur_pakai": "tulis-ulang",
+    "pemicu_relevansi": "Kebutuhan dikte offline nyata atau rilis stabil.",
+    "risiko": "Perawatan proyek kecil; klaim offline belum terverifikasi."
+  },
+  {
+    "nama": "OfficeAPI (officesdk)",
+    "url": "https://github.com/officesdk/OfficeAPI",
+    "kategori": "mcp",
+    "tanggal_diperiksa": "2026-12-22",
+    "metrik": {
+      "bintang": 1,
+      "fork": 0,
+      "catatan": "Terdaftar 2026-12-18; repo hanya dokumen, lisensi tidak teridentifikasi, biner tertutup."
+    },
+    "klaim": "Edit dokumen lokal lossless via MCP.",
+    "fakta": "Dari dokumen: wajib akun/kunci, cek langganan vendor, trial 14 hari, instalasi curl|sh, tidak ada kode diaudit.",
+    "status": "ditolak",
+    "jalur_pakai": "tanpa-integrasi",
+    "pemicu_relevansi": "Kode dibuka, lisensi jelas, harga resmi, rekam jejak >6 bulan; pola laporan layout ditiru clean-room.",
+    "risiko": "Biner tertutup akses tulis dokumen, aktivasi daring."
+  },
+  {
+    "nama": "Kilo Gateway (rute gratis)",
+    "url": "https://kilo.ai/docs/gateway/models-and-providers",
+    "kategori": "api-gratis",
+    "tanggal_diperiksa": "2026-12-22",
+    "metrik": {
+      "catatan": "Docs resmi dibaca 2026-12-22 tanpa angka kuota; pembacaan pihak ketiga: 200/jam/IP 2026-12-03 menjadi 100/jam/IP 2026-12-18."
+    },
+    "klaim": "Model gratis lewat gateway.",
+    "fakta": "Docs resmi memperingatkan endpoint gratis trial, jangan data pribadi/rahasia, router dapat ke penyedia pencatat prompt.",
+    "status": "ditolak",
+    "jalur_pakai": "tanpa-integrasi",
+    "pemicu_relevansi": "Angka kuota resmi terbit lagi dan rute no-training tertulis.",
+    "risiko": "May-train pada rute gratis, kuota tidak terhitung resmi."
+  }
+]
